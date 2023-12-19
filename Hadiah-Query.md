@@ -1,6 +1,6 @@
 Jawaban:
 
-no 1 Total rows: 44 rows
+no 1 Total rows: 15 rows
 
 ![Screenshot 2023-12-19 104034](https://github.com/Vrenzy092/cloudQuery-Hadiah/assets/149794533/392f8ded-7039-4781-abe9-6ddc16773721)
 
