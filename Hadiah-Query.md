@@ -2,7 +2,8 @@ Jawaban:
 
 no 1 Total rows: 44 rows
 
-![Screenshot 2023-12-19 091310](https://github.com/Vrenzy092/cloudQuery-Hadiah/assets/149794533/85e0d02d-9b3b-458d-b6f4-e3c8e35c56a9)
+![Screenshot 2023-12-19 103305](https://github.com/Vrenzy092/cloudQuery-Hadiah/assets/149794533/6eede2fb-a607-4dc7-9b3c-db0d22b567ec)
+
 
 kisaran total konsumsi dan unit adalah 9,738,199 bytes
 
